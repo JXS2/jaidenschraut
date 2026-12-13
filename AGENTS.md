@@ -12,9 +12,9 @@ A single static page (Next.js App Router, TypeScript) recreating a finished high
 The page is a **recreation, not a redesign**. Colors, typography, spacing, radii, and hover states
 are final and were specified externally; do not "improve" copy or layout without Jaiden asking.
 
-The handoff bundle lives outside the repo (it is deliberately not committed) at
-`/Users/jxschraut/firstmate/data/jaidenschraut-handoff/`.
-The binding reference is now `dense-variant.html` there: the approved **dense, index-forward**
+The handoff bundle lives outside the repo and is deliberately not committed; it is kept by the
+captain, not at a fixed path in this repo. Ask the captain for a copy if it is not at hand.
+The binding reference is now `dense-variant.html` in that bundle: the approved **dense, index-forward**
 layout that this site implements, and the file to check a spacing or type value against.
 `README.md` in that bundle and `Jaiden Schraut v2.dc.html` describe the earlier airy layout that
 the dense one superseded; they still define the palette and the a11y conventions, but not the
